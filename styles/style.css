@@ -1,0 +1,339 @@
+.page {
+  min-inline-size: 320px;
+  font-size: clamp(16px, 1.5vw, 20px);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(48px, 7vw, 90px);
+} 
+
+.header,
+.footer {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+}
+
+.header {
+  padding: clamp(16px, 3.5vw, 50px);
+}
+
+.footer {
+  padding: clamp(32px, 6vw, 92px) clamp(16px, 3.5vw, 50px);
+}
+
+.block {
+  padding: 0 clamp(16px, 3.5vw, 50px);
+}
+
+.header-title {
+  grid-column: 1;
+  font-size: clamp(22px, 2.5vw, 30px);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #1a1a1a;
+  position: relative;
+  display: inline-block; 
+  padding-top: 5px; 
+}
+
+.header-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: clamp(15px, 5vw, 120px);
+  flex-wrap: wrap;
+  grid-column: 3;
+}
+
+.cover {
+  padding: clamp(90px, 66.38px + 8.97vw, 165px) clamp(16px, 3.5vw, 50px) clamp(16px, 3.5vw, 50px);
+  background-image: url(../images/var2.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: max(450px, 45vw);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(50px, 39.66px + 2.76vw, 70px);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: #ffffff;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.15) 0%,
+    rgba(0, 0, 0, 0.4) 35%,
+    rgba(0, 0, 0, 0.5) 65%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  z-index:0;
+}
+
+.cover-title {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: clamp(30px, 4.5vw, 50px);
+  line-height: 1.15;
+  position: relative;
+  z-index: 1;
+  letter-spacing: 0.02em;
+}
+
+.cover-text-section {
+  position: relative;
+  z-index: 1;
+}
+
+.cover-text {
+  color: #ffffff;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.about-us,
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: clamp(20px, 3vw, 40px);
+}
+
+.about-us-text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  line-height: 1.5;
+}
+
+.about-us-image {
+  width: 100%;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.services-list-item {
+  font-size: clamp(20px, 2.5vw, 32px);
+  border-bottom: 2px solid #000000;
+  padding-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.plus-icon {
+  flex-shrink: 0;
+  stroke: #000000;
+}
+
+.contacts {
+  padding-top: clamp(24px, 4vw, 50px);
+  padding-bottom: clamp(24px, 4vw, 50px);
+  background-image: url(../images/contacts.jpg);
+  display:grid;
+  grid-template-columns: 1fr auto;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: max(450px, 45vw);
+}
+
+.contacts-text {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  font-size: clamp(20px, 2.5vw, 32px);
+  font-weight: 500;
+  color: #ffffff;
+  justify-content: center;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.footer-menu {
+  display: flex;
+  flex-direction: column;
+  grid-column: 3;
+}
+
+#services,
+#contacts {
+  scroll-margin-top: 30px;
+}
+
+.cover-title,
+.cover-text {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+
+
+@media (max-width: 768px) {
+  .header,
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .header-menu,
+  .footer-menu {
+    grid-column: 1;
+    justify-content: flex-start;
+  }
+
+  .contacts {
+    grid-template-columns: 1fr;
+  }
+
+  .contacts-text {
+    grid-column: 1;
+  }
+
+  .overlay {
+    background: rgba(0, 0, 0, 0.45);
+  }
+}
+
+
+
+.services-list-item {
+  font-size: clamp(20px, 2.5vw, 30px);
+  border-bottom: 2px solid #000000;
+}
+
+.service-button {
+  width: 100%;
+  padding: 0 0 8px 0;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  cursor: pointer;
+  color: #1a1a1a;
+}
+
+.plus-icon {
+  flex-shrink: 0;
+  stroke: #000000;
+  transition: transform 0.3s ease;
+}
+
+/* Плюсик плавно поворачивается при наведении */
+.service-button:hover .plus-icon {
+  transform: rotate(90deg);
+}
+
+/* Стили модального окна */
+.service-modal {
+  border: none;
+  padding: 0;
+  max-width: min(90vw, 750px);
+  width: 100%;
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+/* Затемнение фона вокруг модального окна */
+.service-modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(3px);
+}
+
+.modal-content {
+  position: relative;
+  padding: 48px clamp(20px, 4vw, 40px) clamp(20px, 4vw, 40px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.modal-close {
+  position: absolute;
+  top: clamp(16px, 3vw, 28px);
+  right: clamp(16px, 3vw, 28px);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #1a1a1a;
+  transition: transform 0.2s ease;
+}
+
+.modal-close:hover {
+  transform: scale(1.15);
+}
+
+
+
+.modal-image {
+  width: auto;
+  max-width: 100%;
+  max-height: 60vh;
+  object-fit: contain;
+}
+
+.modal-description {
+  font-size: clamp(16px, 1.5vw, 18px);
+  line-height: 1.5;
+}
+
+/* Блокировка прокрутки страницы, пока открыто окно */
+body:has(.service-modal[open]) {
+  overflow: hidden;
+}
+
+.modal-slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.85);
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  z-index: 2;
+}
+
+.slider-btn:hover {
+  background-color: #ffffff;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.slider-btn-prev {
+  left: 12px;
+}
+
+.slider-btn-next {
+  right: 12px;
+}
