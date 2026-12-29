@@ -6,7 +6,8 @@ const servicesData = {
       './images/painting-2.webp',
       './images/painting-3.webp',
       './images/painting-4.webp',
-      './images/painting-5.webp'
+      './images/painting-5.webp',
+      './images/painting-6.webp'
     ],
     description: 'Подготовка стен под покраску и обои, выравнивание поверхностей, нанесение декоративных покрытий.'
   },
@@ -41,7 +42,9 @@ const servicesData = {
       './images/moldings-1.webp',
       './images/moldings-2.webp',
       './images/moldings-3.webp',
-      './images/moldings-4.webp'
+      './images/moldings-4.webp',
+      './images/moldings-5.webp',
+      './images/moldings-6.webp'
     ],
     description: 'Монтаж молдингов, карнизов и плинтусов любой сложности. Используемые материалы - полиуретан, гипс, дюрополимер.'
   }
